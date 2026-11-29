@@ -1,42 +1,33 @@
-# Hi there, I'm Parth! 👋
+# Hi, I'm Parth 👋
 
 [![GitHub followers](https://img.shields.io/github/followers/parth-2005?label=Follow&style=social)](https://github.com/parth-2005)
 [![Website](https://img.shields.io/badge/Website-Portfolio-blue)](https://2005-parth.github.io/portfolio)
 
-## 👨‍💻 About Me
-- 🌟 **Tech Enthusiast** | **Nyctophile** | **Technophile** | **Monophile**
-- 🎓 3rd Year B.Tech in Information and Communication Technology at PDEU (Class of 2027)
-- 💻 Passionate about Software Development and IoT
-- 🎯 Aspiring to create innovative and world-class hardware & software solutions
+**Systems · AI · Markets**
 
-## 🔧 Technologies & Tools
-- **Languages:** Python, Java, C, C++, Dart, JavaScript
-- **Frameworks & Tools:** Flutter, React, Node.js, Express, MongoDB, Flask, HTML, CSS
-- **IoT:** Raspberry Pi, MQTT, Adafruit IO
+I build reliable software, work on LLM-powered systems, and study how technology and markets move.
 
-## 🚀 Projects
-### 🔹 **Snapchat-like AR Face Filters App**
-- **Description:** Developed an AR face filter app using ARCore and Android Studio with Kotlin.
-- **Features:** Filters include Sunglasses, Wizard Hat, Halo Helmet, Scifi Helmet. Users can switch filters, capture images, and share on social media.
+## About
 
-### 🔹 **LiFi Data Transfer**
-- **Description:** Built a data transfer system using LiFi with Raspberry Pi Pico and laptop integration.
-- **Key Components:** Utilized LED and USB data cable for communication.
+- 🎓 Final-year B.Tech in ICT at PDEU (Class of 2027), Ahmedabad
+- 🤖 AI Engineer Intern at Solvay5: multi-agent research workflows for enterprise R&D
+- ☁️ Cloud & DevOps (Docker, CI/CD, AWS); mentor to 100+ students at Encode PDEU
+- 📈 Learning: market and technology-trend analysis
 
-### 🔹 **Home Automation System**
-- **Description:** Created a smart home automation system using Flutter, MQTT, and Raspberry Pi.
-- **Features:** Remote control of home appliances via a Flutter app with real-time updates.
+## Stack
 
-## 🧠 What I'm Learning
-- **Current Focus:** AR face filters in Unity, enhancing Flutter development, and exploring new technologies in IoT.
+- **AI:** LLMs, multi-agent systems, RAG, evaluation, LangChain
+- **Systems:** Python, JavaScript/TypeScript, C/C++, FastAPI, Node.js, Docker, GitHub Actions, AWS, Linux
+- **Data:** PostgreSQL, MongoDB, MySQL
 
-## 🌌 Interests
-- **Nocturnal Skies** | **Cosmic Wonders** | **Innovation in Digital Cosmos**
+## Selected projects
 
-## 📈 GitHub Stats
-![Parth's GitHub stats](https://github-readme-stats.vercel.app/api?username=parth-2005&show_icons=true&theme=radical)
+- **Automated Deployment Pipeline**: GitHub Actions + Docker + AWS EC2, deploy-on-commit releases.
+- **CourtConnect**: real-time booking platform (Node.js, Express, Socket.IO, MongoDB) with concurrent-booking conflict handling and JWT auth.
+- **Assistive Edge AI Device**: Raspberry Pi, OpenCV and FFmpeg, with Linux services for boot-time hardware polling and AI pipelines.
 
-## 🌐 Connect with Me
-- **Portfolio:** [parth-2005.github.io](https://2005-parth.github.io)
-- **Email:** [pjpanot260305@gmail.com](mailto:pjpanot260305@gmail.com)
-- **LinkedIn:** [linkedin.com/in/parth-2005](https://linkedin.com/in/parth-2005)
+## Writing and links
+
+- Blog: https://hashnode.com/@2005Parth
+- LinkedIn: https://www.linkedin.com/in/parth-panot-005b01245/
+- X: https://x.com/2005_pparth
